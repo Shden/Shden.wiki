@@ -1,3 +1,4 @@
 # Topics
 
 * [[1 wire network]]
+* [[Router setup]]
