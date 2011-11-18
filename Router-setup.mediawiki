@@ -1,5 +1,7 @@
 * Router type: ASUS WL-500gP V2
-* Firmware upgrade: http://oleg.wl500g.info/
+* Firmware upgrade: 
+** http://oleg.wl500g.info/
+** http://koppel.cz/cdmawifi/download/171/ (this one works with USB modem right)
 ** AT^U2DIAG=0 (устройство в режиме только модем)
 ** AT^U2DIAG=1 (устройство в режиме модем + CD-ROM)
 ** AT^U2DIAG=255 (устройство в режиме модем + CD-ROM + Card Reader)
