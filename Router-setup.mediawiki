@@ -2,6 +2,7 @@
 * Firmware upgrade: 
 ** http://oleg.wl500g.info/
 ** http://koppel.cz/cdmawifi/download/171/ (this one works with USB modem right)
+* In order to make Megafon USB modem [[HUAWEI E1550]] work, its onboard CD-ROM and card reader should be disabled:
 ** AT^U2DIAG=0 (устройство в режиме только модем)
 ** AT^U2DIAG=1 (устройство в режиме модем + CD-ROM)
 ** AT^U2DIAG=255 (устройство в режиме модем + CD-ROM + Card Reader)
