@@ -2,3 +2,4 @@
 
 * [[1 wire network]]
 * [[Router setup]]
+* [[Controller]]
