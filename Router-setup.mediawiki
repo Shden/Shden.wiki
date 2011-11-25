@@ -12,3 +12,5 @@
 * AT^SYSCFG=14,2,3FFFFFFF,2,4 (Только 3G/WCDMA) [selected]
 * AT^SYSCFG=2,1,3FFFFFFF,2,4 (предпочитать GPRS/EDGE)
 * AT^SYSCFG=2,2,3FFFFFFF,2,4 (предпочитать 3G/WCDMA)
+
+* [[Router restart]] - to restart if uplink does not work
