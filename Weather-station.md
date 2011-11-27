@@ -1,0 +1,1 @@
+* http://www.wviewweather.com/ - communication packet for weather stations
