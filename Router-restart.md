@@ -30,6 +30,7 @@ fi
 done
 exit 0
 ```
+(Актуальная версия лежит в https://github.com/Shden/Shden/blob/master/ping-reboot)
 
 Жмём "Esc" и сохраняем в файл командой
 
