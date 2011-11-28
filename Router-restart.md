@@ -8,11 +8,11 @@ Password: admin
 
 Создаём недостающий каталог 
 
-mkdir /tmp/local/sbin
+``mkdir /tmp/local/sbin``
 
 Запускаем редактор и используем "копипаст"
 
-vi
+``vi``
 
 Веделяем весь фрагмент (желательно заблаговременно перенести в блокнот)
 В редакторе vi переходим в режим редактирования, нажав "i" и всталяем скрипт, начиная с верхнего левого угла
@@ -34,25 +34,25 @@ exit 0
 
 Жмём "Esc" и сохраняем в файл командой
 
-:w /tmp/local/sbin/ping-reboot
+``:w /tmp/local/sbin/ping-reboot``
 
 Выходим из редактора
 
-:q
+``:q``
 
 Просматриваем результат
 
-cat /tmp/local/sbin/ping-reboot
+``cat /tmp/local/sbin/ping-reboot``
 
 Что бы наш файл мог выполниться системой при загрузке, меняем ему атрибуты:
 
-chmod +x /tmp/local/sbin/ping-reboot
+``chmod +x /tmp/local/sbin/ping-reboot``
 
 Не забываем сохраняться
 
-flashfs save && flashfs commit
+```flashfs save && flashfs commit
 
-reboot
+reboot```
 
 ***
 
@@ -63,19 +63,19 @@ vi
  #!/bin/sh
  /usr/local/sbin/ping-reboot &
 ```
-:w /tmp/local/sbin/post-boot
+```:w /tmp/local/sbin/post-boot
 :q
 
-cat /tmp/local/sbin/post-boot
+cat /tmp/local/sbin/post-boot```
 
 Делаем скрипт post-boot исполняемым
 
-chmod +x /tmp/local/sbin/post-boot
+``chmod +x /tmp/local/sbin/post-boot``
 
 сохраняем последние изменения
 
-flashfs save && flashfs commit && flashfs enable
+``flashfs save && flashfs commit && flashfs enable``
 
 Всё готово! Перегружается и пробуем!
 
-reboot
+``reboot``
