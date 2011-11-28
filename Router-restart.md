@@ -1,8 +1,9 @@
 Зайти телнетом на роутер: 
+```
 c:/> telnet 192.168.1.1 
 Login: admin
 Password: admin
-
+```
 дальше в консоли (можно через copy/paste)
 
 Создаём недостающий каталог 
@@ -16,17 +17,19 @@ vi
 Веделяем весь фрагмент (желательно заблаговременно перенести в блокнот)
 В редакторе vi переходим в режим редактирования, нажав "i" и всталяем скрипт, начиная с верхнего левого угла
 
- #!/bin/sh
- PINGADRESS=192.168.0.33
- sleep 60
- while true; do 
- if ping -c 1 $PINGADRESS > /dev/null 2>&1 ; then
- sleep 60
- else
- reboot
- fi
- done
- exit 0
+```
+#!/bin/sh
+PINGADRESS=192.168.0.33
+sleep 60
+while true; do 
+if ping -c 1 $PINGADRESS > /dev/null 2>&1 ; then
+sleep 60
+else
+reboot
+fi
+done
+exit 0
+```
 
 Жмём "Esc" и сохраняем в файл командой
 
@@ -50,14 +53,15 @@ flashfs save && flashfs commit
 
 reboot
 
--------------------------------------------
+***
+
 Аналогично со вторым скриптом
 
 vi
-
+```
  #!/bin/sh
  /usr/local/sbin/ping-reboot &
-
+```
 :w /tmp/local/sbin/post-boot
 :q
 
