@@ -50,9 +50,9 @@ exit 0
 
 Не забываем сохраняться
 
-```flashfs save && flashfs commit
+``flashfs save && flashfs commit``
 
-reboot```
+``reboot``
 
 ***
 
@@ -63,10 +63,12 @@ vi
  #!/bin/sh
  /usr/local/sbin/ping-reboot &
 ```
-```:w /tmp/local/sbin/post-boot
-:q
 
-cat /tmp/local/sbin/post-boot```
+``:w /tmp/local/sbin/post-boot``
+
+``:q``
+
+``cat /tmp/local/sbin/post-boot``
 
 Делаем скрипт post-boot исполняемым
 
