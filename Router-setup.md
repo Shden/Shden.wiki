@@ -1,0 +1,22 @@
+* Router type: ASUS WL-500gP V2
+* Firmware upgrade: 
+ * http://oleg.wl500g.info/
+ * http://koppel.cz/cdmawifi/download/171/ (this one works with USB modem right). Last time this one was used: http://koppel.cz/cdmawifi/download/171/WL500gpV2-1.9.2.7-10-USB-1.71.trx.
+* [[Router restart]] - restart script if uplink does not work
+* Router setup article: [Настройка роутера WL500g Premium](http://ru.wikibooks.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_%D1%80%D0%BE%D1%83%D1%82%D0%B5%D1%80%D0%B0_WL500g_Premium)
+
+## Disabling onboard CD-ROM and card reader
+In order to make Megafon USB modem [[HUAWEI E1550]] work, its onboard CD-ROM and card reader should be disabled:
+
+* AT^U2DIAG=0 (устройство в режиме только модем)
+* AT^U2DIAG=1 (устройство в режиме модем + CD-ROM)
+* AT^U2DIAG=255 (устройство в режиме модем + CD-ROM + Card Reader)
+* AT^U2DIAG=256 (устройство в режиме модем + Card Reader).
+
+## GPRS/EDGE/3G/WCDMA mode selection commands
+
+* AT^SYSCFG=13,1,3FFFFFFF,2,4 (только GPRS/EDGE)
+* AT^SYSCFG=14,2,3FFFFFFF,2,4 (Только 3G/WCDMA) [selected]
+* AT^SYSCFG=2,1,3FFFFFFF,2,4 (предпочитать GPRS/EDGE)
+* AT^SYSCFG=2,2,3FFFFFFF,2,4 (предпочитать 3G/WCDMA)
+
