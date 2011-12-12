@@ -2,3 +2,8 @@
 * Pre-req:
 ** GLib, http://ftp.gnome.org/pub/gnome/sources/glib/2.12/glib-2.12.12.tar.bz2 installation instructions: http://www.linuxfromscratch.org/blfs/view/6.3/general/glib2.html
 * Build: make
+
+## OpenWRT build
+
+* Download OpenWRT SDK, http://downloads.openwrt.org
+** Tried: http://downloads.openwrt.org/backfire/10.03.1-rc6/x86_generic/OpenWrt-SDK-x86-for-Linux-i686-gcc-4.1.2_uClibc-0.9.30.1.tar.bz2
