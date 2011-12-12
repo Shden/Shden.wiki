@@ -13,9 +13,6 @@ In order to make Megafon USB modem [[HUAWEI E1550]] work, its onboard CD-ROM and
 * AT^U2DIAG=255 (устройство в режиме модем + CD-ROM + Card Reader)
 * AT^U2DIAG=256 (устройство в режиме модем + Card Reader).
 
-## Installing OWFS
-* http://owfs.org/index.php?page=wireless-router
-
 ## GPRS/EDGE/3G/WCDMA mode selection commands
 
 * AT^SYSCFG=13,1,3FFFFFFF,2,4 (только GPRS/EDGE)
@@ -23,3 +20,5 @@ In order to make Megafon USB modem [[HUAWEI E1550]] work, its onboard CD-ROM and
 * AT^SYSCFG=2,1,3FFFFFFF,2,4 (предпочитать GPRS/EDGE)
 * AT^SYSCFG=2,2,3FFFFFFF,2,4 (предпочитать 3G/WCDMA)
 
+## Installing OWFS
+* http://owfs.org/index.php?page=wireless-router
