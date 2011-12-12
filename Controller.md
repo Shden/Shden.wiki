@@ -5,5 +5,6 @@
 
 ## OpenWRT build
 
+* Step-by-step manual: http://manoftoday.wordpress.com/2007/10/11/writing-and-compiling-a-simple-program-for-openwrt/
 * Download OpenWRT SDK, http://downloads.openwrt.org
 ** Tried: http://downloads.openwrt.org/backfire/10.03.1-rc6/x86_generic/OpenWrt-SDK-x86-for-Linux-i686-gcc-4.1.2_uClibc-0.9.30.1.tar.bz2
