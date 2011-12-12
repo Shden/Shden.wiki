@@ -27,4 +27,6 @@ In order to make Megafon USB modem [[HUAWEI E1550]] work, its onboard CD-ROM and
 ```
 src/gz optware http://wl500g.googlecode.com/svn/ipkg/optware-d
 ```
+* ipkg update
+* ipkg install owfs
 
