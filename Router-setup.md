@@ -21,4 +21,8 @@ In order to make Megafon USB modem [[HUAWEI E1550]] work, its onboard CD-ROM and
 * AT^SYSCFG=2,2,3FFFFFFF,2,4 (предпочитать 3G/WCDMA)
 
 ## Installing OWFS
-* http://owfs.org/index.php?page=wireless-router
+* Flashdrive should be mounted on /opt
+* ipkg should work
+* modify /opt/etc/ipkg.conf to add Oleg's repository with OWFS build for ASUS WL-500G:
+'''src/gz optware http://wl500g.googlecode.com/svn/ipkg/optware-d
+
