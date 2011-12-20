@@ -24,3 +24,13 @@ cd /home/den/Shden/shc/OpenWrt-SDK-Linux-i686-1
 make clean
 make V=99
 ```
+* Deploy to ASUS:
+```
+cd /home/den/Shden/shc/OpenWrt-SDK-Linux-i686-1/bin/packages
+scp controller_1_mipsel.ipk admin@192.168.1.1:
+```
+* Install on ASUS:
+ * Terminal/ssl to ASUS as admin
+ * Go root home dir
+ * ``ipkg install controller_1_mipsel.ipk``
+ * Test everything
