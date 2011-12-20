@@ -15,4 +15,4 @@
 cd OpenWrt-SDK-Linux-i686-1/package/package
 cp /home/den/Shden/shc/* . -r
 ```
-TODO: try create symlink instead of copying.
+**TODO**: try create symlink instead of copying.
