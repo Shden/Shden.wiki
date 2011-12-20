@@ -10,3 +10,8 @@
  * Tried: http://downloads.openwrt.org/backfire/10.03.1-rc6/x86_generic/OpenWrt-SDK-x86-for-Linux-i686-gcc-4.1.2_uClibc-0.9.30.1.tar.bz2
  * **Finally taken**: http://downloads.openwrt.org/whiterussian/0.9/OpenWrt-SDK-Linux-i686-1.tar.bz2
 * Installed to home dir: ``tar xfj OpenWrt-SDK-Linux-i686-1.tar.bz2``
+* Copy sources to the proper place in the SDK structure:
+```
+cd OpenWrt-SDK-Linux-i686-1/package/package
+cp /home/den/Shden/shc/* . -r
+```
