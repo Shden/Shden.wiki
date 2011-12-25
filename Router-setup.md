@@ -32,3 +32,7 @@ src/gz optware http://wl500g.googlecode.com/svn/ipkg/optware-d
 * ipkg update
 * ipkg install owfs
 
+## Current Brod
+Product ID:	WL500gpv2
+Firmware Version:	1.9.2.7
+Firmware Release:	1.9.2.7-10-USB-1.71 
