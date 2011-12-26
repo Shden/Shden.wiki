@@ -1,8 +1,9 @@
 * Router type: ASUS WL-500gP V2
 * Firmware upgrade: 
  * http://oleg.wl500g.info/
- * http://koppel.cz/cdmawifi/download/171/ (worked with USB modem right). Last time [this one] (http://koppel.cz/cdmawifi/download/171/WL500gpV2-1.9.2.7-10-USB-1.71.trx) was used. Actually it turned out to be 2.4 kernel ;-)
+ * http://koppel.cz/cdmawifi/download/171/ (worked with USB modem right). Last time [this one] (http://koppel.cz/cdmawifi/download/171/WL500gpV2-1.9.2.7-10-USB-1.71.trx) was used. Actually it turned out to be 2.4 kernel ;-) And this is working good enough currently.
  * http://code.google.com/p/wl500g/, **start trying this** http://wl500g.googlecode.com/files/WL500gpv2-1.9.2.7-rtn-r3497.trx
+ * A new build 3702 http://wl500g.googlecode.com/files/WL500gpv2-1.9.2.7-rtn-r3702.trx
 * [[Router restart]] - restart script if uplink does not work
 * Router setup article: [Настройка роутера WL500g Premium](http://ru.wikibooks.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_%D1%80%D0%BE%D1%83%D1%82%D0%B5%D1%80%D0%B0_WL500g_Premium)
 * To check out: SMS module and OpenWRT build instructions: http://smstools3.kekekasvi.com/topic.php?id=584
