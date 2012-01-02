@@ -16,7 +16,7 @@ cp /home/den/Shden/shc/* . -r
 cp /home/den/Shden/shc/mips/Makefile .
 #OR create symlinks (better):
 ln /home/den/Shden/shc -s
-ls /home/den/Shden/shc/mips/Makefile -s
+ln /home/den/Shden/shc/mips/Makefile -s
 ```
 * MIPS build:
 ```
