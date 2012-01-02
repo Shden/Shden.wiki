@@ -11,10 +11,13 @@
 * Copy controller sources and MIPS makefile to the proper place in the SDK structure:
 ```
 cd OpenWrt-SDK-Linux-i686-1/package/package
+#Copy to build dir:
 cp /home/den/Shden/shc/* . -r
 cp /home/den/Shden/shc/mips/Makefile .
+#OR create symlinks (better):
+ln /home/den/Shden/shc -s
+ls /home/den/Shden/shc/mips/Makefile -s
 ```
-**TODO**: try create symlink instead of copying.
 * MIPS build:
 ```
 cd /home/den/Shden/shc/OpenWrt-SDK-Linux-i686-1
