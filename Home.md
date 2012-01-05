@@ -4,3 +4,4 @@
 * [[Router setup]]
 * [[Controller]]
 * [[Weather station]]
+* [[Web UI]]
