@@ -3,8 +3,8 @@
 * [[1-wire mounting]]
 
 ## Home devices and IDs
-ls  /mnt/1wire/ -1:
-* 10.AEFF8F020800
+`ls  /mnt/1wire/ -1`
+> * 10.AEFF8F020800
 * 10.C0F48F020800
 * 10.C9F68F020800
 * 10.CE0290020800
