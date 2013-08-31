@@ -1,6 +1,6 @@
 * OWFS 1-Wire File System, http://owfs.org/
 * Sources http://sourceforge.net/projects/owfs/files/
-* [[1-wire mounting]]
+* [[1-wire wiring]]
 * [[Humidity sensor]] from Sheepwalk
 
 ## Home devices and IDs
