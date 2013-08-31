@@ -1,3 +1,7 @@
+# Twisted pair wiring
+
+# Obsolete
+
 Разводка 1-Wire
 
 * Зеленый - ноль
