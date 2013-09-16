@@ -4,5 +4,5 @@
 * [[1 wire network]]
 * [[Router setup]]
 * [[Controller]]
-* [[Weather station]]
+* [[Weather]]
 * [[Web UI]]
