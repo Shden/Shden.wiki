@@ -5,13 +5,13 @@
 * Test OWFS is up and running: /opt/owfs/bin/owfs -u -m /mnt/1wire
 * Make OWFS start on boot:
  * Create boot script
-'''
+```
 sudo cat /etc/init.d/owfsstart.sh <<
 #!/bin/bash
 echo "starting OWFS..."
 /opt/owfs/bin/owfs -u -m /mnt/1wire
-'''
+```
  * Make the system run the new boot script
-'''
+```
 update-rc.d owfsstart.sh defaults
-'''
+```
