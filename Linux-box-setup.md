@@ -71,4 +71,6 @@ sudo apt-get install apache2 php5
 </VirtualHost>
 ```
  * Restart Apache:
-```sudo /etc/init.d/apache2 restart```
+```
+sudo /etc/init.d/apache2 restart
+```
