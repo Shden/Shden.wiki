@@ -70,3 +70,5 @@ sudo apt-get install apache2 php5
 	CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
+ * Restart Apache:
+```sudo /etc/init.d/apache2 restart```
