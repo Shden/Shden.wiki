@@ -9,7 +9,7 @@ cd Shden/shc
 make
 ```
 * Build latest OWFS
- * Nice article on how to build OWFS: http://dtopcms.ru/docs/debian/owfs.shtml
+ * Nice article on how to build OWFS: [http://dtopcms.ru/docs/debian/owfs.shtml](http://dtopcms.ru/docs/debian/owfs.shtml)
  * Don't forget to get LIBUSB first apt-get install libusb-dev
 * sudo mkdir /mnt/1wire
 * Test OWFS is up and running: 
