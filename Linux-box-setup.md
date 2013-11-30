@@ -6,7 +6,7 @@ git clone https://github.com/Shden/Shden.git
 ```
 * Make controllers:
 ```
-cd Shden/shc
+cd ~/Shden/shc
 make
 ```
 * Build latest OWFS
