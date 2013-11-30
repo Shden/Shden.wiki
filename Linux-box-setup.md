@@ -29,3 +29,7 @@ echo "starting OWFS..."
 ```
 update-rc.d owfsstart.sh defaults
 ```
+* Install Apache and PHP:
+```
+sudo apt-get install apache2 php5
+```
