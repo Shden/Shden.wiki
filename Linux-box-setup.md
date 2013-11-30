@@ -2,16 +2,19 @@
  * Nice article on how to build OWFS: http://dtopcms.ru/docs/debian/owfs.shtml
  * Don't forget to get LIBUSB first apt-get install libusb-dev
 * sudo mkdir /mnt/1wire
-* Test OWFS is up and running: /opt/owfs/bin/owfs -u -m /mnt/1wire
+* Test OWFS is up and running: 
+```
+/opt/owfs/bin/owfs -u -m /mnt/1wire
+```
 * Make OWFS start on boot:
- * Create boot script
+ * Create the boot script:
 ```
 sudo cat /etc/init.d/owfsstart.sh <<
 #!/bin/bash
 echo "starting OWFS..."
 /opt/owfs/bin/owfs -u -m /mnt/1wire
 ```
- * Make the system run the new boot script
+ * Make the system running the new boot script:
 ```
 update-rc.d owfsstart.sh defaults
 ```
