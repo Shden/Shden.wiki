@@ -1,3 +1,13 @@
+* Ensure git is installed
+* Clone the latest SHDEN version to the home directory:
+```
+cd ~
+git clone https://github.com/Shden/Shden.git
+```
+* Make controllers:
+cd Shden/shc
+make
+```
 * Build latest OWFS
  * Nice article on how to build OWFS: http://dtopcms.ru/docs/debian/owfs.shtml
  * Don't forget to get LIBUSB first apt-get install libusb-dev
