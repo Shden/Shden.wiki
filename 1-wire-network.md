@@ -2,6 +2,7 @@
 * Sources http://sourceforge.net/projects/owfs/files/
 * [[1-wire wiring]]
 * [[Humidity sensor]] from Sheepwalk
+* About [[smart battery monitor]]
 
 ## Home devices and IDs
 `ls  /mnt/1wire/ -1`
