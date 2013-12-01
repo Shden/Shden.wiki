@@ -74,3 +74,7 @@ sudo apt-get install apache2 php5
 ```
 sudo /etc/init.d/apache2 restart
 ```
+
+* Install MySQL
+ * ...
+ * MySQL support for PHP: ```$ sudo apt-get install php5-mysql```
