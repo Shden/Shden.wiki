@@ -15,7 +15,7 @@ make
 * Test OWFS is up and running: 
 ```
 sudo mkdir /mnt/1wire
-/opt/owfs/bin/owfs -u -m /mnt/1wire
+sudo /opt/owfs/bin/owfs -u -m /mnt/1wire
 ```
 * Make OWFS start on boot:
  * Create the boot script:
