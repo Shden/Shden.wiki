@@ -23,8 +23,13 @@ sudo /opt/owfs/bin/owfs -u -m /mnt/1wire
 sudo cat /etc/init.d/owfsstart.sh <<
 #!/bin/bash
 echo "starting OWFS..."
-/opt/owfs/bin/owfs -u -m /mnt/1wire
+/opt/owfs/bin/owfs -u -m /mnt/1wire --allow_other
 ```
+ * Add a line to /etc/fuse.conf
+```
+user_allow_other
+```
+
  * Make the system running the new boot script:
 ```
 update-rc.d owfsstart.sh defaults
