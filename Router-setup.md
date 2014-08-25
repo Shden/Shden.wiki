@@ -7,6 +7,7 @@
 * [[Router restart]] - restart script if uplink does not work
 * Router setup article: [Настройка роутера WL500g Premium](http://ru.wikibooks.org/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_%D1%80%D0%BE%D1%83%D1%82%D0%B5%D1%80%D0%B0_WL500g_Premium)
 * To check out: SMS module and OpenWRT build instructions: http://smstools3.kekekasvi.com/topic.php?id=584
+* 3G modem settings for Megafon: 
 
 ## Disabling onboard CD-ROM and card reader
 In order to make Megafon USB modem [[HUAWEI E1550]] work, its onboard CD-ROM and card reader should be disabled:
