@@ -83,3 +83,9 @@ sudo /etc/init.d/apache2 restart
 * Install MySQL
  * ...
  * MySQL support for PHP: ```$ sudo apt-get install php5-mysql```
+
+* Allow non-root access to RS-485 dongle:
+ * Add the following line to the end of ```/etc/udev/rules.d/40-scratch.rules```:
+```
+ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", ACTION=="add", MODE="0777"
+```
