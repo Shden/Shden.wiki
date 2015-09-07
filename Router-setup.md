@@ -1,4 +1,8 @@
-* Router type: ASUS WL-500gP V2
+Router type: ASUS WL-500gP V2.
+# For 4G on Huawei E3272
+* Lots of reading on the topic: http://4pda.ru/forum/index.php?showtopic=508842&st=6220.
+
+# For 3G on Huawei E1550
 * Firmware upgrade: 
  * http://oleg.wl500g.info/
  * http://koppel.cz/cdmawifi/download/171/ (worked with USB modem right). Last time [this one] (http://koppel.cz/cdmawifi/download/171/WL500gpV2-1.9.2.7-10-USB-1.71.trx) was used. Actually it turned out to be 2.4 kernel ;-) And this is working good enough currently.
