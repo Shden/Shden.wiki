@@ -1,8 +1,14 @@
 ASUS WL-500gP V2
 
 # For 4G on Huawei E3272
+* Finally managed to use E3272 with the current router, same firmware. Changes:
+ * ```AT^SETPORT="FF;10,12"``` - modem only mode.
+ * Vendor and product code updated to ```12d1x1506```
+ * NB: didn't really tested 3g/4g mode hard selection on modem, probably will have to do that later.
+
+## Also
 * Lots of reading on the topic: http://4pda.ru/forum/index.php?showtopic=508842&st=6220.
- * Universal configuration approach: http://4pda.ru/forum/index.php?s=&showtopic=508842&view=findpost&p=29880601. Test this first!
+ * Universal configuration approach: http://4pda.ru/forum/index.php?s=&showtopic=508842&view=findpost&p=29880601. This didn't really worked, though seems to be close to a working approach.
 
 # For 3G on Huawei E1550
 * Firmware upgrade: 
