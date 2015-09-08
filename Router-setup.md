@@ -1,4 +1,6 @@
-Router type: ASUS WL-500gP V2.
+* [[Asus WL-500gP V2]]
+* [[Asus WL-600gp]]
+
 # For 4G on Huawei E3272
 * Lots of reading on the topic: http://4pda.ru/forum/index.php?showtopic=508842&st=6220.
  * Universal configuration approach: http://4pda.ru/forum/index.php?s=&showtopic=508842&view=findpost&p=29880601. Test this first!
