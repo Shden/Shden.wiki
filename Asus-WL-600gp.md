@@ -43,3 +43,8 @@ config 'interface' 'wan'
 	option 'ifname' 'eth1.1'
 	option 'proto' 'dhcp'
 ```
+
+## Issues with the router
+
+* Default routing is not saved, so should be restored after each router reboot in order to have an internet connection for the router itself. **Note:** this does not affect any hosts connected via router - they have routing working ok. To restore default routing from router: ```route add default gw 192.168.1.1```.
+* For some reason, USB devices are not detected at all, ```dmesg``` keeps silence for any devices plugged. Even after virtually any possible modules were installed. At least ```lsusb``` works now, but can only display hub itself.
