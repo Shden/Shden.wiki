@@ -6,3 +6,6 @@
 * [[Controller]]
 * [[Weather]]
 * [[Web UI]]
+
+***
+* AT commands to send/receive SMS: http://www.developershome.com/sms/howToSendSMSFromPC.asp
