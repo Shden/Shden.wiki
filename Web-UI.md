@@ -3,7 +3,7 @@
  * openssl configuration @ misty
 * Step by step:
  * Create new CA, server and client certs using ```createSSLCert``` script
- * Copy brodSSL.tar to remote host: sip brodSSL.tar den@85.26.213.178:~/
+ * Copy brodSSL.tar to remote host: scp brodSSL.tar den@85.26.213.178:~/
  * ssl to the box
  * Unpack tar -xf brodSSL.tar
  * sudo mv CA/brodCA.CRT Shden/secure/CA/
