@@ -1,14 +1,14 @@
-* http://www.jquerymobile.com - not sure this is relevant
-* JPGraph: http://jpgraph.net/download/download.php?p=5
- * GD support installation:
-
-```
-sudo apt-get install php5-gd
-``` 
- * JpGraph 25128 error fix: http://colekcolek.com/2012/05/16/how-to-fix-jpgraph-error-the-function-imageantialias-is-not-available/
-
+# SSL certificate installation
 * SSL certificate instructions: http://www.garex.net/apache/
  * openssl configuration @ misty
+* Step by step:
+ * Create new CA, server and client certs using ```createSSLCert``` script
+ * Copy brodSSL.tar to remote host: sip brodSSL.tar den@85.26.213.178:~/
+ * ssl to the box
+ * Unpack tar -xf brodSSL.tar
+ * sudo mv CA/brodCA.CRT Shden/secure/CA/
+ * sudo mv server/certificates/brodWEB.CRT Shden/secure/certificates/
+ * sudo mv server/keys/brodWEB.KEY Shden/secure/keys/
 
 # REST server setup
 
