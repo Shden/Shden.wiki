@@ -36,12 +36,12 @@ Create the boot script /etc/init.d/owfsstart.sh:
 ```
 #!/bin/bash
 ### BEGIN INIT INFO
-# Provides:          <your script name>
+# Provides:          OFWS start on boot
 # Required-Start:    $all
 # Required-Stop:     
 # Default-Start:     2 3 4 5
 # Default-Stop:      0 1 6
-# Short-Description: Manage my cool stuff
+# Short-Description: OFWS start on boot
 ### END INIT INFO
 echo "starting OWFS..."
 owfs -u -m /mnt/1wire --allow_other
