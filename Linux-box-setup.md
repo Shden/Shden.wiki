@@ -101,7 +101,7 @@ sudo /etc/init.d/apache2 restart
 ```
 
 * Install MySQL
- * ...
+ * ```$ sudo apt-get install mysql-server```
  * MySQL support for PHP: ```$ sudo apt-get install php7.0-mysql```
 
 * Allow non-root access to RS-485 dongle:
