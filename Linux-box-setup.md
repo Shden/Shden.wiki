@@ -9,7 +9,7 @@ TODO: what to edit.
 sudo raspi-config
 ```
 
-### Get the latest ShDen sources
+### Get the latest sources
 * Ensure git is installed
 * Clone the latest SHDEN version to the home directory:
 ```
@@ -32,10 +32,17 @@ sudo owfs -u -m /mnt/1wire # Test OWFS is up and running
 ```
 
 ###  Make OWFS start on boot:
-Create the boot script:
+Create the boot script /etc/init.d/owfsstart.sh:
 ```
-sudo cat /etc/init.d/owfsstart.sh <<
 #!/bin/bash
+### BEGIN INIT INFO
+# Provides:          <your script name>
+# Required-Start:    $all
+# Required-Stop:     
+# Default-Start:     2 3 4 5
+# Default-Stop:      0 1 6
+# Short-Description: Manage my cool stuff
+### END INIT INFO
 echo "starting OWFS..."
 owfs -u -m /mnt/1wire --allow_other
 ```
