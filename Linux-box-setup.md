@@ -5,34 +5,39 @@ Need 192.168.1.162 to work with router in ShDen.
 TODO: what to edit.
 
 ### Enable SSH
-TODO
+```
+sudo raspi-config
+```
 
+### Get the latest ShDen sources
 * Ensure git is installed
 * Clone the latest SHDEN version to the home directory:
 ```
 cd ~
 git clone https://github.com/Shden/Shden.git
 ```
-* Make controllers:
+### Make mercury236
 ```
-cd ~/Shden/shc
+cd ~/Shden/mercury236
+git submodule init
+git submodule update
 make
 ```
-* Build latest OWFS
- * Nice article on how to build OWFS: http://dtopcms.ru/docs/debian/owfs.shtml.
- * Don't forget to get LIBUSB first apt-get install libusb-dev
-* Test OWFS is up and running: 
+
+### Install OWFS
 ```
+sudo apt-get install owfs
 sudo mkdir /mnt/1wire
-sudo /opt/owfs/bin/owfs -u -m /mnt/1wire
+sudo owfs -u -m /mnt/1wire # Test OWFS is up and running
 ```
-* Make OWFS start on boot:
- * Create the boot script:
+
+###  Make OWFS start on boot:
+Create the boot script:
 ```
 sudo cat /etc/init.d/owfsstart.sh <<
 #!/bin/bash
 echo "starting OWFS..."
-/opt/owfs/bin/owfs -u -m /mnt/1wire --allow_other
+owfs -u -m /mnt/1wire --allow_other
 ```
  * Add a line to /etc/fuse.conf
 ```
