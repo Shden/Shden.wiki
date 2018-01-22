@@ -124,3 +124,13 @@ $ sudo mysql -u root -D SHDEN < sp_heating_consumption.sql
 ```
 ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", ACTION=="add", MODE="0777"
 ```
+
+### Node.js
+```
+$ sudo curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+$ sudo apt-get install nodejs
+$ sudo apt-get install npm
+cd ~/ShDen/shc
+npm install
+```
+
