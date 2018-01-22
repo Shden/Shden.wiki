@@ -1,3 +1,12 @@
+## Reviewed for Stretch from Raspbian & on Raspberry Pi 2
+
+### Setting static IP
+Need 192.168.1.162 to work with router in ShDen.
+TODO: what to edit.
+
+### Enable SSH
+TODO
+
 * Ensure git is installed
 * Clone the latest SHDEN version to the home directory:
 ```
