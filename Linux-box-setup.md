@@ -105,6 +105,20 @@ Note that in Debian Stretch MySQL was replaced with MariaDB
  * ```$ sudo apt-get install mysql-server```
  * MySQL support for PHP: ```$ sudo apt-get install php7.0-mysql```
 
+Restore DB, go to db directory first, then:
+```
+$ sudo mysql -u root
+CRTEATE DATABASE SHDEN;
+quit
+
+$ sudo mysql -u root -D SHDEN < create_db.sql 
+$ sudo mysql -u root -D SHDEN < sp_change_presence.sql 
+$ sudo mysql -u root -D SHDEN < sp_get_power_statistics.sql 
+$ sudo mysql -u root -D SHDEN < sp_get_statistics.sql 
+$ sudo mysql -u root -D SHDEN < sp_heating_consumption.sql 
+```
+
+### RS-485 dongle
 * Allow non-root access to RS-485 dongle:
  * Add the following line to the end of ```/etc/udev/rules.d/40-scratch.rules```:
 ```
