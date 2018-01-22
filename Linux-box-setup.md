@@ -46,18 +46,17 @@ Create the boot script /etc/init.d/owfsstart.sh:
 echo "starting OWFS..."
 owfs -u -m /mnt/1wire --allow_other
 ```
- * Add a line to /etc/fuse.conf
-```
-user_allow_other
-```
-
- * Make the system running the new boot script:
+Make the system running the new boot script:
 ```
 sudo update-rc.d owfsstart.sh defaults
 ```
-* Install Apache and PHP:
+Add a line to /etc/fuse.conf
 ```
-sudo apt-get install apache2 php5
+user_allow_other
+```
+### Install Apache and PHP:
+```
+sudo apt-get install apache2 php
 ```
 
 * Apache configuration:
