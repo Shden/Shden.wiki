@@ -100,7 +100,8 @@ sudo apt-get install apache2 php
 sudo /etc/init.d/apache2 restart
 ```
 
-* Install MySQL
+###  Install MySQL
+Note that in Debian Stretch MySQL was replaced with MariaDB
  * ```$ sudo apt-get install mysql-server```
  * MySQL support for PHP: ```$ sudo apt-get install php7.0-mysql```
 
