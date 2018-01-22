@@ -137,11 +137,11 @@ npm install
 ### Cron setup
 
 ```
-* * * * * /home/den/n/bin/node /home/den/Shden/shc/heating.js --csv >> /home/den/Shden/shc/log/heating.log
+* * * * * node /home/den/Shden/shc/heating.js --csv >> /home/den/Shden/shc/log/heating.log
 
 * * * * * /home/den/Shden/mercury236/mercury236 /dev/ttyUSB0 --csv >> /home/den/Shden/shc/log/power.log
 
-*/3 * * * * /home/den/n/bin/node /home/den/Shden/shc/ventilation.js >> /home/den/Shden/shc/log/ventilation.log
+*/3 * * * * node /home/den/Shden/shc/ventilation.js >> /home/den/Shden/shc/log/ventilation.log
 
 */30 * * * * curl localhost/API/1.1/repellers/RefreshPulse
 
