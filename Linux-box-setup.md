@@ -46,7 +46,7 @@ user_allow_other
 
  * Make the system running the new boot script:
 ```
-update-rc.d owfsstart.sh defaults
+sudo update-rc.d owfsstart.sh defaults
 ```
 * Install Apache and PHP:
 ```
