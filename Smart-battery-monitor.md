@@ -1,2 +1,0 @@
-* Using DS2348 with 12V lead acid battery, app note: http://www.maximintegrated.com/app-notes/index.mvp/id/125#rp
-* Circuit components, nominals etc: https://www.icloud.com/iw/#numbers/BAI6hDUnc71CgXb-5MiBU44D4H0kzKMF0YCE/Smart_battery_monitor
