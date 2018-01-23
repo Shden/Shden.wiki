@@ -71,12 +71,14 @@ sudo apt-get install apache2 php
 		Options FollowSymLinks
 		AllowOverride None
 	</Directory>
-	<Directory /home/den/Shden/shweb/>
-		Options Indexes FollowSymLinks MultiViews
-		AllowOverride AuthConfig
-		Order allow,deny
-		allow from all
-	</Directory>
+        <Directory /home/den/Shden/shweb/>
+                Options Indexes FollowSymLinks MultiViews
+                AllowOverride All
+                AuthType Basic
+                AuthName "Restricted Content"
+                AuthUserFile /home/den/Shden/secure/apasswords
+                Require valid-user
+        </Directory>
 
 	ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
 	<Directory "/usr/lib/cgi-bin">
