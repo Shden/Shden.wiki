@@ -3,7 +3,6 @@
 * [[Linux box setup]]
 * [[1 wire network]]
 * [[Router setup]]
-* [[Controller]]
 * [[Weather]]
 * [[Web UI]]
 * [[Humidity control]]
