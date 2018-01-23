@@ -1,8 +1,6 @@
 * OWFS 1-Wire File System, http://owfs.org/
 * Sources http://sourceforge.net/projects/owfs/files/
-* [[1-wire wiring]]
 * [[Humidity sensor]] from Sheepwalk
-* About [[smart battery monitor]] on DS2438
 
 ## Home devices and IDs
 `ls  /mnt/1wire/ -1`
