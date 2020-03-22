@@ -135,8 +135,10 @@ Listen 81
 ```
 
  * Enable config:
+```
 sudo a2ensite shden-80-protected.conf
 sudo a2ensite shden-81-internal.conf
+```
 
  * Restart Apache:
 ```
