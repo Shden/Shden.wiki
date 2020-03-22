@@ -60,8 +60,8 @@ sudo apt-get install apache2 php
 ```
 
 * Apache configuration:
- * Config file location: /etc/apache2/sites-available/default
- * Config file:
+ * Config file /etc/apache2/sites-available/shden-80-protected.conf:
+ 
 ```
 <VirtualHost *:80>
 	ServerAdmin webmaster@localhost
@@ -97,6 +97,47 @@ sudo apt-get install apache2 php
 	CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
+
+ * Config file /etc/apache2/sites-available/shden-81-internal.conf:
+```
+Listen 81
+
+<VirtualHost *:81>
+	ServerAdmin denis.afanassiev@gmail.com
+	ServerName shden_internal
+	DocumentRoot /home/den/Shden/shweb
+	<Directory />
+		Options FollowSymLinks
+		AllowOverride None
+	</Directory>
+	<Directory /home/den/Shden/shweb/>
+		Options Indexes FollowSymLinks MultiViews
+		AllowOverride All
+	</Directory>
+
+	ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
+	<Directory "/usr/lib/cgi-bin">
+		AllowOverride None
+		Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
+		Order allow,deny
+		Allow from all
+	</Directory>
+
+	ErrorLog ${APACHE_LOG_DIR}/error.log
+
+	# Possible values include: debug, info, notice, warn, error, crit,
+	# alert, emerg.
+	LogLevel warn
+
+	CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+
+```
+
+ * Enable config:
+sudo a2ensite shden-80-protected.conf
+sudo a2ensite shden-81-internal.conf
+
  * Restart Apache:
 ```
 sudo /etc/init.d/apache2 restart
