@@ -56,7 +56,7 @@ $ sudo systemctl enable mercury-mon
 ```
 4. Start the service:
 ```
-$ sudo systemctl start
+$ sudo systemctl start mercury-mon
 ```
 5. Check the status of service:
 ```
