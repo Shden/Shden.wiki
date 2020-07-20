@@ -99,6 +99,7 @@ owfs -u -m /mnt/1wire --allow_other
 ```
 Make the system running the new boot script:
 ```
+sudo chmod +x /etc/init.d/owfsstart.sh
 sudo update-rc.d owfsstart.sh defaults
 ```
 Add a line to /etc/fuse.conf
