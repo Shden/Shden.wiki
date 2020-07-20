@@ -1,22 +1,34 @@
-## Reviewed for Stretch from Raspbian & on Raspberry Pi 2
+## Reviewed for Raspberry Pi 3
 
-### Setting static IP
+### 1. Setting static IP
 Need 192.168.1.162 to work with router in ShDen.
-TODO: what to edit.
 
-### Enable SSH
+How to set up:
+```
+sudo nano /etc/dhcpcd.conf
+```
+Edit to get smth like:
+
+```
+interface eth0
+static ip_address=192.168.1.162
+static routers=192.168.1.1
+static domain_name_servers=192.168.1.1
+```
+
+### 2. Enable SSH
 ```
 sudo raspi-config
 ```
 
-### Get the latest sources
+### 3. Get the latest sources
 * Ensure git is installed
 * Clone the latest SHDEN version to the home directory:
 ```
 cd ~
 git clone https://github.com/Shden/Shden.git
 ```
-### Make mercury236
+### 4. Make mercury236
 ```
 cd ~/Shden/mercury236
 git submodule init
@@ -24,10 +36,10 @@ git submodule update
 make
 ```
 
-#### Install mercury-mon as a service
-1. Create service file
+#### 4.1. Install mercury-mon as a service
+4.1.1. Create service file
 ```
-$ sudo nano /etc/systemd/system/mercury-mon.service
+sudo nano /etc/systemd/system/mercury-mon.service
 ```
 content as follows:
 ```
@@ -46,31 +58,31 @@ KillMode=process
 [Install]
 WantedBy=multi-user.target
 ```
-2. Reload services:
+4.1.2. Reload services:
 ```
-$ sudo systemctl daemon-reload
+sudo systemctl daemon-reload
 ```
-3. Enable the service:
+4.1.3. Enable the service:
 ```
-$ sudo systemctl enable mercury-mon
+sudo systemctl enable mercury-mon
 ```
-4. Start the service:
+4.1.4. Start the service:
 ```
-$ sudo systemctl start mercury-mon
+sudo systemctl start mercury-mon
 ```
-5. Check the status of service:
+4.1.5. Check the status of service:
 ```
-$ systemctl status mercury-mon
+systemctl status mercury-mon
 ```
 
-### Install OWFS
+### 5. Install OWFS
 ```
 sudo apt-get install owfs
 sudo mkdir /mnt/1wire
 sudo owfs -u -m /mnt/1wire # Test OWFS is up and running
 ```
 
-###  Make OWFS start on boot:
+###  6. Make OWFS start on boot:
 Create the boot script /etc/init.d/owfsstart.sh:
 ```
 #!/bin/bash
@@ -93,13 +105,32 @@ Add a line to /etc/fuse.conf
 ```
 user_allow_other
 ```
-### Install Apache and PHP:
+### 7. Apache and PHP
+
+#### 7.1. Install Apache
 ```
 sudo apt-get install apache2 php
 ```
 
-* Apache configuration:
- * Config file /etc/apache2/sites-available/shden-80-protected.conf:
+#### 7.2. Apache configuration:
+
+##### 7.2.1. Make sure /etc/apache2/apache2.conf has / directory commented out:
+
+```
+#<Directory />
+#	Options FollowSymLinks
+#	AllowOverride None
+#	Require all denied
+#</Directory>
+```
+
+##### 7.2.2. Vitual host at port 80 setup:
+
+```
+sudo nano /etc/apache2/sites-available/shden-80-protected.conf
+```
+
+contents:
  
 ```
 <VirtualHost *:80>
@@ -137,7 +168,14 @@ sudo apt-get install apache2 php
 </VirtualHost>
 ```
 
- * Config file /etc/apache2/sites-available/shden-81-internal.conf:
+##### 7.2.3. Vitual host at port 81 setup:
+
+```
+sudo nano /etc/apache2/sites-available/shden-81-internal.conf
+```
+
+contents:
+
 ```
 Listen 81
 
@@ -184,42 +222,52 @@ sudo a2ensite shden-81-internal.conf
 sudo /etc/init.d/apache2 restart
 ```
 
-###  Install MySQL
-Note that in Debian Stretch MySQL was replaced with MariaDB
- * ```$ sudo apt-get install mysql-server```
- * MySQL support for PHP: ```$ sudo apt-get install php7.0-mysql```
+###  8. Install MariaDB
+
+8.1. ```sudo apt-get install mariadb-server```
+
+8.2. MySQL support for PHP: ```sudo apt-get install php-mysql```
 
 Restore DB, go to db directory first, then:
 ```
-$ sudo mysql -u root
-CRTEATE DATABASE SHDEN;
+sudo mysql -u root
+CREATE DATABASE SHDEN;
 quit
 
-$ sudo mysql -u root -D SHDEN < create_db.sql 
-$ sudo mysql -u root -D SHDEN < sp_change_presence.sql 
-$ sudo mysql -u root -D SHDEN < sp_get_power_statistics.sql 
-$ sudo mysql -u root -D SHDEN < sp_get_statistics.sql 
-$ sudo mysql -u root -D SHDEN < sp_heating_consumption.sql 
-$ sudo mysql -u root -D SHDEN < sp_add_heating_record.sql
+cd ~/Shden/db
+
+sudo mysql -u root -D SHDEN < create_db.sql 
+sudo mysql -u root -D SHDEN < sp_change_presence.sql 
+sudo mysql -u root -D SHDEN < sp_get_power_statistics.sql 
+sudo mysql -u root -D SHDEN < sp_get_statistics.sql 
+sudo mysql -u root -D SHDEN < sp_heating_consumption.sql 
+sudo mysql -u root -D SHDEN < sp_add_heating_record.sql
 ```
 
-### RS-485 dongle
+### 9. RS-485 dongle
 * Allow non-root access to RS-485 dongle:
  * Add the following line to the end of ```/etc/udev/rules.d/40-scratch.rules```:
 ```
 ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", ACTION=="add", MODE="0777"
 ```
 
-### Node.js
+### 10. Node.js
+
+Note: Node 7 is deprecated as of now. Version should be upgraded sooner rather than later!!!
+
 ```
-$ curl -sL https://deb.nodesource.com/setup_7.x | sudo bash -
-$ sudo apt-get install nodejs
-$ sudo apt-get install npm
-cd ~/ShDen/shc
+curl -sL https://deb.nodesource.com/setup_7.x | sudo bash -
+sudo apt-get install nodejs
+sudo apt-get install npm
+cd ~/Shden/shc
 npm install
 ```
 
-### Cron setup
+### 11. Cron setup
+
+```
+crontab -e
+```
 
 ```
 * * * * * node /home/den/Shden/shc/heating.js --csv >> /home/den/Shden/shc/log/heating.log
