@@ -1,3 +1,6 @@
+sudo mysql -u root
+GRANT ALL ON SHDEN.* TO webuser@localhost IDENTIFIED BY 'webuser';
+
 # SSL certificate installation
 * SSL certificate instructions: http://www.garex.net/apache/
  * openssl configuration @ misty
