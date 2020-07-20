@@ -1,6 +1,6 @@
 # Topics
 
-* [[Linux box setup]]
+* [[Raspberry setup]]
 * [[1 wire network]]
 * [[Router setup]]
 * [[Weather]]
