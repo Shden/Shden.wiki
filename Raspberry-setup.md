@@ -275,3 +275,15 @@ crontab -e
 
 */10 * * * * /home/den/Shden/db/logdbimport
 ```
+
+### 12. Controllers setup
+
+12.1. Create or copy (from local) ```api-credentials.json``` file in ```shc/config``` directory.
+
+12.2. Allow www-data access to ```heating.json```
+
+```
+cd ~/Shden/shc/config
+sudo chown www-data:www-data heating.json 
+sudo chmod g+rw heating.json 
+```
