@@ -1,5 +1,8 @@
+# 1. Grant the web app access to DB
+```
 sudo mysql -u root
 GRANT ALL ON SHDEN.* TO webuser@localhost IDENTIFIED BY 'webuser';
+```
 
 # SSL certificate installation
 * SSL certificate instructions: http://www.garex.net/apache/
