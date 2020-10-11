@@ -218,6 +218,13 @@ sudo a2ensite shden-80-protected.conf
 sudo a2ensite shden-81-internal.conf
 ```
 
+ * Add passwords for access via port 80:
+
+```
+mkdir /home/den/Shden/secure
+sudo htpasswd -c /home/den/Shden/secure/apasswords [username]
+```
+
  * Restart Apache:
 ```
 sudo /etc/init.d/apache2 restart
