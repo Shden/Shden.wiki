@@ -225,6 +225,12 @@ mkdir /home/den/Shden/secure
 sudo htpasswd -c /home/den/Shden/secure/apasswords [username]
 ```
 
+ * Enable mod_rewrite for API
+
+```
+sudo a2enmod rewrite
+```
+
  * Restart Apache:
 ```
 sudo /etc/init.d/apache2 restart
