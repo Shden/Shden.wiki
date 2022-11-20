@@ -86,11 +86,11 @@ openssl x509 -sha256 -req -days 365 -in server.csr -CA ca.crt -CAkey ca.key -set
 ```
 openssl rsa -in server.key -out server.nopass.key
 ```
-### Transfer 3 items to the server
+### Transfer 3 items to the server (EC2 public address should be used):
 ```
-scp -i ~/AWS/DA-AWS-key.pem server.crt  den@18.184.115.169:~
-scp -i ~/AWS/DA-AWS-key.pem server.nopass.key den@18.184.115.169:~
-scp -i ~/AWS/DA-AWS-key.pem ca.crt den@18.184.115.169:~
+scp -i ~/AWS/DA-AWS-key.pem server.crt den@ec2-3-68-66-142.eu-central-1.compute.amazonaws.com:~
+scp -i ~/AWS/DA-AWS-key.pem server.nopass.key den@ec2-3-68-66-142.eu-central-1.compute.amazonaws.com:~
+scp -i ~/AWS/DA-AWS-key.pem ca.crt den@ec2-3-68-66-142.eu-central-1.compute.amazonaws.com:~
 ```
 ## Client
 ### Create client key and certificate signing request
